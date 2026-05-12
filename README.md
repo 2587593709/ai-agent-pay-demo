@@ -18,6 +18,19 @@ This repo demonstrates the ai-agent-pay-demo flow:
 npm test
 ```
 
+## Settings theme toggle
+
+Use `src/theme.js` on the settings page to initialize a light/dark mode toggle:
+
+```js
+const { initThemeToggle } = require('./src/theme')
+
+initThemeToggle(document.querySelector('#theme-toggle'))
+```
+
+The helper stores the user's preference in `localStorage` under `settings-theme`,
+applies a `dark` class to the document root, and keeps `data-theme` in sync.
+
 ## Known Bug
 
 The CSV parser does not handle Chinese full-width commas (U+FF0C `，`). See Issue #1.
